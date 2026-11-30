@@ -24,23 +24,25 @@ def generate_launch_description():
         output='screen'
     )
 
-    camera_node = Node(
-        package='camera_robot',
-        executable='camera_node',
-        name='camera_node',
-        output='screen'
-    )
+    # camera_node = Node(
+    #     package='camera_robot',
+    #     executable='camera_node',
+    #     name='camera_node',
+    #     output='screen'
+    # )
 
-    transform_node = Node(
-            package='kontrol_robot',
-            executable='transform_node',
-            name='transform_node',
-            output='screen'
-        )
+    # transform_node = Node(
+    #         package='kontrol_robot',
+    #         executable='transform_node',
+    #         name='transform_node',
+    #         output='screen'
+    #     )
 
 
     return LaunchDescription([
         zmq_node,
-        # serial_node,
+        serial_node,
+        # camera_node,
+        # transform_node,
         udp_node
     ])

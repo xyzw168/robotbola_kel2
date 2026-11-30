@@ -1,0 +1,36 @@
+[0.847s] Invoking command in '/home/ulil/Bandha_ws/src/kontrol_robot': PYTHONPATH=/home/ulil/Bandha_ws/build/kontrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/kontrol_robot build --build-base /home/ulil/Bandha_ws/build/kontrol_robot/build install --record /home/ulil/Bandha_ws/build/kontrol_robot/install.log --install-scripts $base/lib/kontrol_robot --single-version-externally-managed install_data
+[0.993s] running egg_info
+[0.999s] writing ../../build/kontrol_robot/kontrol_robot.egg-info/PKG-INFO
+[0.999s] writing dependency_links to ../../build/kontrol_robot/kontrol_robot.egg-info/dependency_links.txt
+[0.999s] writing entry points to ../../build/kontrol_robot/kontrol_robot.egg-info/entry_points.txt
+[1.000s] writing requirements to ../../build/kontrol_robot/kontrol_robot.egg-info/requires.txt
+[1.000s] writing top-level names to ../../build/kontrol_robot/kontrol_robot.egg-info/top_level.txt
+[1.013s] reading manifest file '../../build/kontrol_robot/kontrol_robot.egg-info/SOURCES.txt'
+[1.014s] writing manifest file '../../build/kontrol_robot/kontrol_robot.egg-info/SOURCES.txt'
+[1.014s] running build
+[1.014s] running build_py
+[1.014s] copying kontrol_robot/omni_kinematics.py -> /home/ulil/Bandha_ws/build/kontrol_robot/build/lib/kontrol_robot
+[1.014s] copying kontrol_robot/__init__.py -> /home/ulil/Bandha_ws/build/kontrol_robot/build/lib/kontrol_robot
+[1.014s] copying kontrol_robot/kinematics_node.py -> /home/ulil/Bandha_ws/build/kontrol_robot/build/lib/kontrol_robot
+[1.014s] copying kontrol_robot/transform_node.py -> /home/ulil/Bandha_ws/build/kontrol_robot/build/lib/kontrol_robot
+[1.015s] running install
+[1.017s] running install_lib
+[1.022s] copying /home/ulil/Bandha_ws/build/kontrol_robot/build/lib/kontrol_robot/omni_kinematics.py -> /home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages/kontrol_robot
+[1.022s] copying /home/ulil/Bandha_ws/build/kontrol_robot/build/lib/kontrol_robot/__init__.py -> /home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages/kontrol_robot
+[1.022s] copying /home/ulil/Bandha_ws/build/kontrol_robot/build/lib/kontrol_robot/kinematics_node.py -> /home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages/kontrol_robot
+[1.022s] copying /home/ulil/Bandha_ws/build/kontrol_robot/build/lib/kontrol_robot/transform_node.py -> /home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages/kontrol_robot
+[1.023s] byte-compiling /home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages/kontrol_robot/omni_kinematics.py to omni_kinematics.cpython-310.pyc
+[1.024s] byte-compiling /home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages/kontrol_robot/__init__.py to __init__.cpython-310.pyc
+[1.024s] byte-compiling /home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages/kontrol_robot/kinematics_node.py to kinematics_node.cpython-310.pyc
+[1.024s] byte-compiling /home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages/kontrol_robot/transform_node.py to transform_node.cpython-310.pyc
+[1.025s] running install_data
+[1.025s] copying resource/kontrol_robot -> /home/ulil/Bandha_ws/install/kontrol_robot/share/ament_index/resource_index/packages
+[1.025s] copying package.xml -> /home/ulil/Bandha_ws/install/kontrol_robot/share/kontrol_robot
+[1.025s] running install_egg_info
+[1.032s] removing '/home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages/kontrol_robot-0.0.0-py3.10.egg-info' (and everything under it)
+[1.035s] Copying ../../build/kontrol_robot/kontrol_robot.egg-info to /home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages/kontrol_robot-0.0.0-py3.10.egg-info
+[1.036s] running install_scripts
+[1.051s] Installing kinematics_node script to /home/ulil/Bandha_ws/install/kontrol_robot/lib/kontrol_robot
+[1.051s] Installing transform_node script to /home/ulil/Bandha_ws/install/kontrol_robot/lib/kontrol_robot
+[1.051s] writing list of installed files to '/home/ulil/Bandha_ws/build/kontrol_robot/install.log'
+[1.070s] Invoked command in '/home/ulil/Bandha_ws/src/kontrol_robot' returned '0': PYTHONPATH=/home/ulil/Bandha_ws/build/kontrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ulil/Bandha_ws/install/kontrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/kontrol_robot build --build-base /home/ulil/Bandha_ws/build/kontrol_robot/build install --record /home/ulil/Bandha_ws/build/kontrol_robot/install.log --install-scripts $base/lib/kontrol_robot --single-version-externally-managed install_data

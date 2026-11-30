@@ -1,0 +1,35 @@
+[0.003s] Invoking command in '/home/ulil/Bandha_ws/build/stm32_ros2_control_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ulil/Bandha_ws/install/kontrol_robot:/home/ulil/Bandha_ws/install/komunikasi_robot:/home/ulil/Bandha_ws/install/camera_robot:/home/ulil/bandha_ws/install/kontrol_robot:/home/ulil/bandha_ws/install/komunikasi_robot:/home/ulil/bandha_ws/install/camera_robot:/opt/ros/humble /usr/bin/cmake /home/ulil/Bandha_ws/src/grappler -DCMAKE_INSTALL_PREFIX=/home/ulil/Bandha_ws/install/stm32_ros2_control_hardware
+[0.129s] -- The C compiler identification is GNU 11.4.0
+[0.246s] -- The CXX compiler identification is GNU 11.4.0
+[0.259s] -- Detecting C compiler ABI info
+[0.334s] -- Detecting C compiler ABI info - done
+[0.339s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.342s] -- Detecting C compile features
+[0.342s] -- Detecting C compile features - done
+[0.344s] -- Detecting CXX compiler ABI info
+[0.410s] -- Detecting CXX compiler ABI info - done
+[0.413s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.413s] -- Detecting CXX compile features
+[0.414s] -- Detecting CXX compile features - done
+[0.420s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.650s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.720s] [31mCMake Error at CMakeLists.txt:12 (find_package):
+[0.720s]   By not providing "Findhardware_interface.cmake" in CMAKE_MODULE_PATH this
+[0.720s]   project has asked CMake to find a package configuration file provided by
+[0.720s]   "hardware_interface", but CMake did not find one.
+[0.720s] 
+[0.720s]   Could not find a package configuration file provided by
+[0.720s]   "hardware_interface" with any of the following names:
+[0.720s] 
+[0.720s]     hardware_interfaceConfig.cmake
+[0.720s]     hardware_interface-config.cmake
+[0.720s] 
+[0.720s]   Add the installation prefix of "hardware_interface" to CMAKE_PREFIX_PATH or
+[0.720s]   set "hardware_interface_DIR" to a directory containing one of the above
+[0.720s]   files.  If "hardware_interface" provides a separate development package or
+[0.720s]   SDK, be sure it has been installed.
+[0.720s] 
+[0.720s] [0m
+[0.720s] -- Configuring incomplete, errors occurred!
+[0.720s] See also "/home/ulil/Bandha_ws/build/stm32_ros2_control_hardware/CMakeFiles/CMakeOutput.log".
+[0.723s] Invoked command in '/home/ulil/Bandha_ws/build/stm32_ros2_control_hardware' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ulil/Bandha_ws/install/kontrol_robot:/home/ulil/Bandha_ws/install/komunikasi_robot:/home/ulil/Bandha_ws/install/camera_robot:/home/ulil/bandha_ws/install/kontrol_robot:/home/ulil/bandha_ws/install/komunikasi_robot:/home/ulil/bandha_ws/install/camera_robot:/opt/ros/humble /usr/bin/cmake /home/ulil/Bandha_ws/src/grappler -DCMAKE_INSTALL_PREFIX=/home/ulil/Bandha_ws/install/stm32_ros2_control_hardware
