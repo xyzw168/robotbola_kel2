@@ -7,7 +7,7 @@ from kontrol_robot.omni_kinematics import OmniKinematics3
 wheel_deg = [120, -120, 0]  # arah dorong roda, derajat (asumsi)
 wheel_radius   = 0.15 # meter, radius roda 
 robot_radius    = 0.20 # meter, jarak pusat robot ke roda (asumsi)
-max_speed        = 10.47 #rad/s   
+max_speed        = 100 #RPM   
 
 
 class KinematicsNode(Node):
@@ -27,15 +27,16 @@ class KinematicsNode(Node):
 
         speeds = self.ik.wheel_speeds(vx, vy, omega)
         normalize_speeds = self.ik.normalize_speeds(speeds)
-
-        out = Float32MultiArray()
-        out.data =  normalize_speeds       
-        self.wheel_speeds_publisher_.publish(out)
         speeds_rounded = [round(speed, 2) for speed in normalize_speeds]
+        
+        out = Float32MultiArray()
+        out.data =  speeds_rounded      
+        self.wheel_speeds_publisher_.publish(out)
+       
         self.get_logger().info(
-            f"w1 front-right: {speeds_rounded[0]} rad/s, "
-            f"w2 front-left: {speeds_rounded[1]} rad/s, "
-            f"w3 rear: {speeds_rounded[2]} rad/s"
+            f"w1 front-right: {speeds_rounded[0]} RPM, "
+            f"w2 front-left: {speeds_rounded[1]} RPM, "
+            f"w3 rear: {speeds_rounded[2]} RPM"
         )           
 def main(args=None):
     rclpy.init(args=args)

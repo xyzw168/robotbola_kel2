@@ -22,8 +22,6 @@ def parse_pesan_android(pesan):
     except ValueError:
         return None
     
-def skala(nilai, rentang_in, maks):
-    return float((nilai / rentang_in) * maks)
     
 
 class TransformNode(Node):
@@ -47,9 +45,9 @@ class TransformNode(Node):
             return None
         
         cmd = Twist()
-        cmd.linear.x = skala(x, RENTANG_IN, 100) 
-        cmd.linear.y = skala(y, RENTANG_IN, 100)
-        cmd.angular.z = skala(z, RENTANG_IN, 100)
+        cmd.linear.x = float(x)
+        cmd.linear.y = float(y)
+        cmd.angular.z = float(z)
 
         grip = Float32()
         grip.data = float(w)
